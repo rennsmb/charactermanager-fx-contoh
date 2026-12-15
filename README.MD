@@ -14,8 +14,8 @@ Mata Kuliah Java Visual (SIH-6406) · UNPRI Prodi Sistem Informasi.
 Java 17 · JavaFX 21 · Maven · Scene Builder · VS Code
 
 ## Cara Menjalankan
-    git clone 
-    cd character-manager-fx-kelompok8
+    git clone https://github.com/rennsmb/charactermanager-fx-contoh.git
+    cd charactermanager-fx-contoh
     mvn javafx:run
 
 ## Struktur Project

@@ -1,6 +1,6 @@
 # CONTRACT — Character Manager v0.7
 
-## 1. Model (milik: Veva Tarigan)
+## 1. Model (milik: ruth tasya)
 Package: com.unpri.charactermanager.model
 
 | Class | Anggota yang dipakai Controller |
@@ -9,7 +9,7 @@ Package: com.unpri.charactermanager.model
 | CharacterManager | `addCharacter(Character)`, `getAllCharacters()`, `getTotalCharacters()`, `isNameTaken(String)`, `getAverageLevel()` |
 | CharacterType | `values()` (`WARRIOR`, `MAGE`, `ARCHER`, `HEALER`) |
 
-## 2. View / FXML (milik: Abil Febrian Panggabean)
+## 2. View / FXML (milik: shintya wulandari)
 Berkas: src/main/resources/com/unpri/charactermanager/view/CharacterView.fxml
 fx:controller = com.unpri.charactermanager.view.CharacterController
 
@@ -27,7 +27,7 @@ fx:controller = com.unpri.charactermanager.view.CharacterController
 
 *(Komponen aksi tanpa `fx:id`: Button "Simpan" dengan `onAction = #handleSave`, Button "Reset" dengan `onAction = #handleReset`)*
 
-## 3. Controller (milik: Natanael Lata Saro Agassi Zebua)
+## 3. Controller (milik:louren kristin)
 Class: com.unpri.charactermanager.view.CharacterController
 
 | Method | Keterangan |
